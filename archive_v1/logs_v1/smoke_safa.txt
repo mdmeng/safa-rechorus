@@ -1,0 +1,47 @@
+INFO:root:Namespace(model_name='SAFA', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-27 15:01:05 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ alpha_init         | 1.5                 
+ alpha_mode         | global              
+ batch_size         | 256                 
+ beta_mode          | scalar              
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 1                   
+ eval_batch_size    | 256                 
+ focal_tau          | 6.0                 
+ gamma              | 0.7                 
+ gpu                | 0                   
+ history_max        | 20                  
+ l2                 | 0                   
+ loss_type          | focal               
+ lr                 | 0.001               
+ main_metric        |                     
+ n_freq_bucket      | 64                  
+ num_heads          | 1                   
+ num_layers         | 1                   
+ num_neg            | 1                   
+ num_workers        | 5                   
+ omega              | 5                   
+ optimizer          | Adam                
+ random_seed        | 0                   
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 5,10,20,50          
+ use_freq           | 1                   
+ use_freq_emb       | 1                   
+ use_pos_emb        | 1                   
+ use_sparse         | 1                   
+===========================================
+INFO:root:Device: cuda
+INFO:root:Reading data from "../data/", dataset = "Grocery_and_Gourmet_Food" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 14681, "# item": 8713, "# entry": 151254
+INFO:root:Appending history info...
+INFO:root:Save corpus to ../data/Grocery_and_Gourmet_Food/SeqReader.pkl

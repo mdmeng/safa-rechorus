@@ -1,0 +1,91 @@
+INFO:root:Namespace(model_name='SASRec', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-28 02:59:52 ---------------------------------------------
+INFO:root:
+================================
+ Arguments          | Values    
+================================
+ batch_size         | 256      
+ data_appendix      |          
+ dataset            | ML_1MTOPK
+ dropout            | 0.0      
+ early_stop         | 10       
+ emb_size           | 64       
+ epoch              | 150      
+ eval_batch_size    | 512      
+ gpu                | 0        
+ history_max        | 20       
+ l2                 | 1e-06    
+ lr                 | 0.0001   
+ main_metric        |          
+ num_heads          | 1        
+ num_layers         | 1        
+ num_neg            | 99       
+ num_workers        | 1        
+ optimizer          | Adam     
+ random_seed        | 2        
+ save_final_results | 1        
+ test_all           | 0        
+ topk               | 5,10,20  
+================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/ML_1MTOPK/SeqReader.pkl
+INFO:root:#params: 222464
+INFO:root:SASRec(
+  (i_embeddings): Embedding(3126, 64)
+  (p_embeddings): Embedding(21, 64)
+  (transformer_block): ModuleList(
+    (0): TransformerLayer(
+      (masked_attn_head): MultiHeadAttention(
+        (q_linear): Linear(in_features=64, out_features=64, bias=True)
+        (k_linear): Linear(in_features=64, out_features=64, bias=True)
+        (v_linear): Linear(in_features=64, out_features=64, bias=True)
+      )
+      (layer_norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout1): Dropout(p=0.0, inplace=False)
+      (linear1): Linear(in_features=64, out_features=64, bias=True)
+      (linear2): Linear(in_features=64, out_features=64, bias=True)
+      (layer_norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout2): Dropout(p=0.0, inplace=False)
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0525,NDCG@5:0.0322,HR@10:0.1033,NDCG@10:0.0484,HR@20:0.2095,NDCG@20:0.0748)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.4929 [45.9 s]	dev=(HR@5:0.4379,NDCG@5:0.3013) [0.1 s] *
+INFO:root:Epoch 2     loss=0.3767 [48.5 s]	dev=(HR@5:0.4805,NDCG@5:0.3405) [0.1 s] *
+INFO:root:Epoch 3     loss=0.3402 [51.0 s]	dev=(HR@5:0.5023,NDCG@5:0.3571) [0.1 s] *
+INFO:root:Epoch 4     loss=0.3242 [47.8 s]	dev=(HR@5:0.5086,NDCG@5:0.3625) [0.1 s] *
+INFO:root:Epoch 5     loss=0.3149 [48.8 s]	dev=(HR@5:0.5086,NDCG@5:0.3675) [0.1 s] *
+INFO:root:Epoch 6     loss=0.3081 [46.6 s]	dev=(HR@5:0.5172,NDCG@5:0.3748) [0.1 s] *
+INFO:root:Epoch 7     loss=0.3029 [46.8 s]	dev=(HR@5:0.5160,NDCG@5:0.3753) [0.1 s] *
+INFO:root:Epoch 8     loss=0.2988 [49.4 s]	dev=(HR@5:0.5242,NDCG@5:0.3804) [0.1 s] *
+INFO:root:Epoch 9     loss=0.2955 [49.9 s]	dev=(HR@5:0.5234,NDCG@5:0.3810) [0.1 s] *
+INFO:root:Epoch 10    loss=0.2926 [50.2 s]	dev=(HR@5:0.5230,NDCG@5:0.3815) [0.1 s] *
+INFO:root:Epoch 11    loss=0.2903 [47.3 s]	dev=(HR@5:0.5246,NDCG@5:0.3821) [0.1 s] *
+INFO:root:Epoch 12    loss=0.2884 [48.4 s]	dev=(HR@5:0.5203,NDCG@5:0.3798) [0.1 s]
+INFO:root:Epoch 13    loss=0.2865 [49.6 s]	dev=(HR@5:0.5308,NDCG@5:0.3832) [0.1 s] *
+INFO:root:Epoch 14    loss=0.2850 [47.4 s]	dev=(HR@5:0.5238,NDCG@5:0.3813) [0.1 s]
+INFO:root:Epoch 15    loss=0.2836 [52.2 s]	dev=(HR@5:0.5269,NDCG@5:0.3835) [0.1 s] *
+INFO:root:Epoch 16    loss=0.2825 [49.9 s]	dev=(HR@5:0.5289,NDCG@5:0.3817) [0.1 s]
+INFO:root:Epoch 17    loss=0.2814 [49.3 s]	dev=(HR@5:0.5219,NDCG@5:0.3797) [0.1 s]
+INFO:root:Epoch 18    loss=0.2805 [48.3 s]	dev=(HR@5:0.5246,NDCG@5:0.3811) [0.1 s]
+INFO:root:Epoch 19    loss=0.2796 [45.5 s]	dev=(HR@5:0.5242,NDCG@5:0.3800) [0.1 s]
+INFO:root:Epoch 20    loss=0.2788 [48.5 s]	dev=(HR@5:0.5215,NDCG@5:0.3802) [0.1 s]
+INFO:root:Epoch 21    loss=0.2781 [49.2 s]	dev=(HR@5:0.5277,NDCG@5:0.3832) [0.1 s]
+INFO:root:Epoch 22    loss=0.2775 [50.7 s]	dev=(HR@5:0.5273,NDCG@5:0.3829) [0.1 s]
+INFO:root:Epoch 23    loss=0.2765 [51.1 s]	dev=(HR@5:0.5250,NDCG@5:0.3833) [0.1 s]
+INFO:root:Epoch 24    loss=0.2762 [45.8 s]	dev=(HR@5:0.5238,NDCG@5:0.3822) [0.1 s]
+INFO:root:Early stop at 24 based on dev result.
+INFO:root:
+Best Iter(dev)=   15	 dev=(HR@5:0.5269,NDCG@5:0.3835) [1170.8 s] 
+INFO:root:Load model from ../model/SASRec/SASRec__ML_1MTOPK__seed2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.5269,NDCG@5:0.3835,HR@10:0.6690,NDCG@10:0.4294,HR@20:0.7963,NDCG@20:0.4618)
+INFO:root:
+Test After Training: (HR@5:0.5317,NDCG@5:0.3986,HR@10:0.6618,NDCG@10:0.4406,HR@20:0.7978,NDCG@20:0.4751)
+INFO:root:Saving top-100 recommendation results to: ../log/SASRec__ML_1MTOPK__seed2/rec-SASRec-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: ../log/SASRec__ML_1MTOPK__seed2/rec-SASRec-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-28 03:19:26 ---------------------------------------------

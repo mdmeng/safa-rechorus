@@ -1,0 +1,99 @@
+INFO:root:Namespace(model_name='BERT4Rec', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-27 17:51:38 ---------------------------------------------
+INFO:root:
+================================
+ Arguments          | Values    
+================================
+ batch_size         | 256      
+ data_appendix      |          
+ dataset            | ML_1MTOPK
+ dropout            | 0.2      
+ early_stop         | 10       
+ emb_size           | 64       
+ epoch              | 150      
+ eval_batch_size    | 512      
+ gpu                | 0        
+ history_max        | 20       
+ l2                 | 1e-06    
+ lr                 | 0.0001   
+ main_metric        |          
+ mask_prob          | 0.2      
+ num_heads          | 2        
+ num_layers         | 2        
+ num_neg            | 1        
+ num_workers        | 5        
+ optimizer          | Adam     
+ random_seed        | 0        
+ save_final_results | 1        
+ test_all           | 0        
+ topk               | 5,10,20  
+================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/ML_1MTOPK/SeqReader.pkl
+INFO:root:#params: 243648
+INFO:root:BERT4Rec(
+  (i_embeddings): Embedding(3127, 64)
+  (encoder): BiTransformerEncoder(
+    (p_embeddings): Embedding(22, 64)
+    (transformer_block): ModuleList(
+      (0-1): 2 x TransformerLayer(
+        (masked_attn_head): MultiHeadAttention(
+          (q_linear): Linear(in_features=64, out_features=64, bias=True)
+          (k_linear): Linear(in_features=64, out_features=64, bias=True)
+          (v_linear): Linear(in_features=64, out_features=64, bias=True)
+        )
+        (layer_norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (linear1): Linear(in_features=64, out_features=64, bias=True)
+        (linear2): Linear(in_features=64, out_features=64, bias=True)
+        (layer_norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        (dropout2): Dropout(p=0.2, inplace=False)
+      )
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0581,NDCG@5:0.0323,HR@10:0.1152,NDCG@10:0.0503,HR@20:0.2168,NDCG@20:0.0758)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=7.1515 [46.8 s]	dev=(HR@5:0.3642,NDCG@5:0.2441) [0.2 s] *
+INFO:root:Epoch 2     loss=6.6452 [52.6 s]	dev=(HR@5:0.3583,NDCG@5:0.2399) [0.3 s]
+INFO:root:Epoch 3     loss=6.3512 [48.1 s]	dev=(HR@5:0.3603,NDCG@5:0.2403) [0.3 s]
+INFO:root:Epoch 4     loss=6.1299 [45.7 s]	dev=(HR@5:0.3708,NDCG@5:0.2497) [0.3 s] *
+INFO:root:Epoch 5     loss=5.9488 [48.2 s]	dev=(HR@5:0.3712,NDCG@5:0.2545) [0.2 s] *
+INFO:root:Epoch 6     loss=5.8449 [46.5 s]	dev=(HR@5:0.3708,NDCG@5:0.2501) [0.2 s]
+INFO:root:Epoch 7     loss=5.7694 [50.0 s]	dev=(HR@5:0.3821,NDCG@5:0.2580) [0.2 s] *
+INFO:root:Epoch 8     loss=5.7113 [49.9 s]	dev=(HR@5:0.3767,NDCG@5:0.2551) [0.3 s]
+INFO:root:Epoch 9     loss=5.6701 [50.1 s]	dev=(HR@5:0.3907,NDCG@5:0.2614) [0.3 s] *
+INFO:root:Epoch 10    loss=5.6327 [49.3 s]	dev=(HR@5:0.3891,NDCG@5:0.2591) [0.3 s]
+INFO:root:Epoch 11    loss=5.6008 [48.1 s]	dev=(HR@5:0.3970,NDCG@5:0.2635) [0.3 s] *
+INFO:root:Epoch 12    loss=5.5727 [50.5 s]	dev=(HR@5:0.3977,NDCG@5:0.2659) [0.2 s] *
+INFO:root:Epoch 13    loss=5.5489 [47.5 s]	dev=(HR@5:0.4012,NDCG@5:0.2685) [0.3 s] *
+INFO:root:Epoch 14    loss=5.5243 [50.0 s]	dev=(HR@5:0.4040,NDCG@5:0.2713) [0.3 s] *
+INFO:root:Epoch 15    loss=5.5038 [50.8 s]	dev=(HR@5:0.4102,NDCG@5:0.2738) [0.2 s] *
+INFO:root:Epoch 16    loss=5.4861 [45.5 s]	dev=(HR@5:0.4020,NDCG@5:0.2677) [0.2 s]
+INFO:root:Epoch 17    loss=5.4664 [50.6 s]	dev=(HR@5:0.4052,NDCG@5:0.2698) [0.3 s]
+INFO:root:Epoch 18    loss=5.4518 [50.2 s]	dev=(HR@5:0.4071,NDCG@5:0.2739) [0.3 s] *
+INFO:root:Epoch 19    loss=5.4379 [49.0 s]	dev=(HR@5:0.4087,NDCG@5:0.2729) [0.2 s]
+INFO:root:Epoch 20    loss=5.4270 [50.5 s]	dev=(HR@5:0.4091,NDCG@5:0.2754) [0.2 s] *
+INFO:root:Epoch 21    loss=5.4154 [47.4 s]	dev=(HR@5:0.4094,NDCG@5:0.2752) [0.3 s]
+INFO:root:Epoch 22    loss=5.4039 [51.7 s]	dev=(HR@5:0.4071,NDCG@5:0.2753) [0.3 s]
+INFO:root:Epoch 23    loss=5.3938 [49.2 s]	dev=(HR@5:0.3993,NDCG@5:0.2700) [0.2 s]
+INFO:root:Epoch 24    loss=5.3829 [48.5 s]	dev=(HR@5:0.4009,NDCG@5:0.2708) [0.3 s]
+INFO:root:Epoch 25    loss=5.3739 [49.8 s]	dev=(HR@5:0.4048,NDCG@5:0.2724) [0.2 s]
+INFO:root:Epoch 26    loss=5.3691 [49.5 s]	dev=(HR@5:0.4020,NDCG@5:0.2710) [0.3 s]
+INFO:root:Epoch 27    loss=5.3585 [49.7 s]	dev=(HR@5:0.4044,NDCG@5:0.2732) [0.3 s]
+INFO:root:Epoch 28    loss=5.3492 [49.0 s]	dev=(HR@5:0.4052,NDCG@5:0.2749) [0.2 s]
+INFO:root:Epoch 29    loss=5.3427 [50.8 s]	dev=(HR@5:0.4036,NDCG@5:0.2727) [0.2 s]
+INFO:root:Early stop at 29 based on dev result.
+INFO:root:
+Best Iter(dev)=   20	 dev=(HR@5:0.4091,NDCG@5:0.2754) [1433.1 s] 
+INFO:root:Load model from ../model/BERT4Rec/BERT4Rec__ML_1MTOPK__seed0.pt
+INFO:root:
+Dev  After Training: (HR@5:0.4091,NDCG@5:0.2754,HR@10:0.5613,NDCG@10:0.3245,HR@20:0.7342,NDCG@20:0.3680)
+INFO:root:
+Test After Training: (HR@5:0.3834,NDCG@5:0.2596,HR@10:0.5459,NDCG@10:0.3120,HR@20:0.7272,NDCG@20:0.3580)
+INFO:root:Saving top-100 recommendation results to: ../log/BERT4Rec__ML_1MTOPK__seed0/rec-BERT4Rec-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: ../log/BERT4Rec__ML_1MTOPK__seed0/rec-BERT4Rec-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-27 18:15:35 ---------------------------------------------

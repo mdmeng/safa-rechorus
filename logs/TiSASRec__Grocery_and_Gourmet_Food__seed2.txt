@@ -1,0 +1,95 @@
+INFO:root:Namespace(model_name='TiSASRec', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-28 01:35:58 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 256                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 150                 
+ eval_batch_size    | 512                 
+ gpu                | 0                   
+ history_max        | 20                  
+ l2                 | 1e-06               
+ lr                 | 0.0001              
+ main_metric        |                     
+ num_heads          | 1                   
+ num_layers         | 1                   
+ num_neg            | 99                  
+ num_workers        | 5                   
+ optimizer          | Adam                
+ random_seed        | 2                   
+ save_final_results | 1                   
+ test_all           | 0                   
+ time_max           | 512                 
+ topk               | 5,10,20             
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/Grocery_and_Gourmet_Food/SeqReader.pkl
+INFO:root:#params: 647104
+INFO:root:TiSASRec(
+  (i_embeddings): Embedding(8714, 64)
+  (p_k_embeddings): Embedding(21, 64)
+  (p_v_embeddings): Embedding(21, 64)
+  (t_k_embeddings): Embedding(513, 64)
+  (t_v_embeddings): Embedding(513, 64)
+  (transformer_block): ModuleList(
+    (0): TimeIntervalTransformerLayer(
+      (masked_attn_head): TimeIntervalMultiHeadAttention(
+        (v_linear): Linear(in_features=64, out_features=64, bias=True)
+        (k_linear): Linear(in_features=64, out_features=64, bias=True)
+        (q_linear): Linear(in_features=64, out_features=64, bias=True)
+      )
+      (layer_norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout1): Dropout(p=0, inplace=False)
+      (linear1): Linear(in_features=64, out_features=64, bias=True)
+      (linear2): Linear(in_features=64, out_features=64, bias=True)
+      (layer_norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout2): Dropout(p=0, inplace=False)
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0563,NDCG@5:0.0331,HR@10:0.1078,NDCG@10:0.0495,HR@20:0.2056,NDCG@20:0.0739)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.6051 [21.7 s]	dev=(HR@5:0.2475,NDCG@5:0.1631) [0.8 s] *
+INFO:root:Epoch 2     loss=0.5226 [19.2 s]	dev=(HR@5:0.3177,NDCG@5:0.2140) [0.7 s] *
+INFO:root:Epoch 3     loss=0.4800 [16.7 s]	dev=(HR@5:0.3511,NDCG@5:0.2428) [0.6 s] *
+INFO:root:Epoch 4     loss=0.4477 [16.8 s]	dev=(HR@5:0.3721,NDCG@5:0.2656) [0.6 s] *
+INFO:root:Epoch 5     loss=0.4188 [16.1 s]	dev=(HR@5:0.3975,NDCG@5:0.2903) [0.6 s] *
+INFO:root:Epoch 6     loss=0.3934 [16.4 s]	dev=(HR@5:0.4154,NDCG@5:0.3091) [0.5 s] *
+INFO:root:Epoch 7     loss=0.3714 [16.9 s]	dev=(HR@5:0.4251,NDCG@5:0.3205) [0.6 s] *
+INFO:root:Epoch 8     loss=0.3517 [16.2 s]	dev=(HR@5:0.4342,NDCG@5:0.3319) [0.7 s] *
+INFO:root:Epoch 9     loss=0.3349 [16.8 s]	dev=(HR@5:0.4398,NDCG@5:0.3397) [0.6 s] *
+INFO:root:Epoch 10    loss=0.3195 [16.3 s]	dev=(HR@5:0.4463,NDCG@5:0.3462) [0.6 s] *
+INFO:root:Epoch 11    loss=0.3054 [16.7 s]	dev=(HR@5:0.4492,NDCG@5:0.3509) [0.7 s] *
+INFO:root:Epoch 12    loss=0.2923 [16.3 s]	dev=(HR@5:0.4505,NDCG@5:0.3529) [0.6 s] *
+INFO:root:Epoch 13    loss=0.2804 [16.2 s]	dev=(HR@5:0.4489,NDCG@5:0.3525) [0.7 s]
+INFO:root:Epoch 14    loss=0.2692 [16.5 s]	dev=(HR@5:0.4482,NDCG@5:0.3535) [0.6 s] *
+INFO:root:Epoch 15    loss=0.2583 [16.7 s]	dev=(HR@5:0.4473,NDCG@5:0.3536) [0.6 s] *
+INFO:root:Epoch 16    loss=0.2488 [16.2 s]	dev=(HR@5:0.4453,NDCG@5:0.3524) [0.5 s]
+INFO:root:Epoch 17    loss=0.2397 [16.5 s]	dev=(HR@5:0.4419,NDCG@5:0.3503) [0.5 s]
+INFO:root:Epoch 18    loss=0.2314 [15.5 s]	dev=(HR@5:0.4395,NDCG@5:0.3496) [0.6 s]
+INFO:root:Epoch 19    loss=0.2235 [15.8 s]	dev=(HR@5:0.4363,NDCG@5:0.3479) [0.6 s]
+INFO:root:Epoch 20    loss=0.2161 [15.7 s]	dev=(HR@5:0.4333,NDCG@5:0.3458) [0.6 s]
+INFO:root:Epoch 21    loss=0.2094 [17.3 s]	dev=(HR@5:0.4292,NDCG@5:0.3422) [0.7 s]
+INFO:root:Epoch 22    loss=0.2030 [17.1 s]	dev=(HR@5:0.4249,NDCG@5:0.3396) [0.7 s]
+INFO:root:Epoch 23    loss=0.1969 [14.9 s]	dev=(HR@5:0.4239,NDCG@5:0.3386) [0.6 s]
+INFO:root:Epoch 24    loss=0.1915 [13.8 s]	dev=(HR@5:0.4195,NDCG@5:0.3366) [0.5 s]
+INFO:root:Early stop at 24 based on dev result.
+INFO:root:
+Best Iter(dev)=   15	 dev=(HR@5:0.4473,NDCG@5:0.3536) [413.3 s] 
+INFO:root:Load model from ../model/TiSASRec/TiSASRec__Grocery_and_Gourmet_Food__seed2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.4473,NDCG@5:0.3536,HR@10:0.5293,NDCG@10:0.3799,HR@20:0.6310,NDCG@20:0.4056)
+INFO:root:
+Test After Training: (HR@5:0.3953,NDCG@5:0.3061,HR@10:0.4795,NDCG@10:0.3333,HR@20:0.5855,NDCG@20:0.3600)
+INFO:root:Saving top-100 recommendation results to: ../log/TiSASRec__Grocery_and_Gourmet_Food__seed2/rec-TiSASRec-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: ../log/TiSASRec__Grocery_and_Gourmet_Food__seed2/rec-TiSASRec-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-28 01:43:02 ---------------------------------------------

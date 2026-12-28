@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.bak*
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ReChorus 运行产物（本仓库的 logs/ 是刻意保留的结果快照，勿忽略）
+data/
+*.pt
+
+# 本地提交打包文件夹（不入库）
+提交/

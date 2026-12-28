@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Caser.py",
+    "path": "src/models/sequential/Caser.py",
+    "sha": "1eca7dc376fa6a774888721b76caaf6cc65c2a75",
+    "size": 4363,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/Caser.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/Caser.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/1eca7dc376fa6a774888721b76caaf6cc65c2a75",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/Caser.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/Caser.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/1eca7dc376fa6a774888721b76caaf6cc65c2a75",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/Caser.py"
+    }
+  },
+  {
+    "name": "Chorus.py",
+    "path": "src/models/sequential/Chorus.py",
+    "sha": "1d011a069800d97816c4495061290c4fd2444eb0",
+    "size": 12856,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/Chorus.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/Chorus.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/1d011a069800d97816c4495061290c4fd2444eb0",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/Chorus.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/Chorus.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/1d011a069800d97816c4495061290c4fd2444eb0",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/Chorus.py"
+    }
+  },
+  {
+    "name": "ComiRec.py",
+    "path": "src/models/sequential/ComiRec.py",
+    "sha": "67ea4683d0db99c4cc9b30e88d85f900ac34f7e3",
+    "size": 3848,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/ComiRec.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/ComiRec.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/67ea4683d0db99c4cc9b30e88d85f900ac34f7e3",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/ComiRec.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/ComiRec.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/67ea4683d0db99c4cc9b30e88d85f900ac34f7e3",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/ComiRec.py"
+    }
+  },
+  {
+    "name": "ContraKDA.py",
+    "path": "src/models/sequential/ContraKDA.py",
+    "sha": "abb5165dfd144b343902fecc17fbf8bec9929d87",
+    "size": 20256,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/ContraKDA.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/ContraKDA.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/abb5165dfd144b343902fecc17fbf8bec9929d87",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/ContraKDA.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/ContraKDA.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/abb5165dfd144b343902fecc17fbf8bec9929d87",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/ContraKDA.py"
+    }
+  },
+  {
+    "name": "ContraRec.py",
+    "path": "src/models/sequential/ContraRec.py",
+    "sha": "4cb26385742adcdbc94ef6e2da24042eb6c54bde",
+    "size": 11519,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/ContraRec.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/ContraRec.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/4cb26385742adcdbc94ef6e2da24042eb6c54bde",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/ContraRec.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/ContraRec.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/4cb26385742adcdbc94ef6e2da24042eb6c54bde",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/ContraRec.py"
+    }
+  },
+  {
+    "name": "FPMC.py",
+    "path": "src/models/sequential/FPMC.py",
+    "sha": "ecbdf7a360869c54d8cfc3549eb83356ccd7d499",
+    "size": 2684,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/FPMC.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/FPMC.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/ecbdf7a360869c54d8cfc3549eb83356ccd7d499",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/FPMC.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/FPMC.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/ecbdf7a360869c54d8cfc3549eb83356ccd7d499",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/FPMC.py"
+    }
+  },
+  {
+    "name": "GRU4Rec.py",
+    "path": "src/models/sequential/GRU4Rec.py",
+    "sha": "7287fb9c21bef3cd53f1d578abad0214f343b582",
+    "size": 2685,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/GRU4Rec.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/GRU4Rec.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/7287fb9c21bef3cd53f1d578abad0214f343b582",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/GRU4Rec.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/GRU4Rec.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/7287fb9c21bef3cd53f1d578abad0214f343b582",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/GRU4Rec.py"
+    }
+  },
+  {
+    "name": "KDA.py",
+    "path": "src/models/sequential/KDA.py",
+    "sha": "650d483727d9dc2a9d0fa7db3ed8e604e8d8300e",
+    "size": 15388,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/KDA.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/KDA.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/650d483727d9dc2a9d0fa7db3ed8e604e8d8300e",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/KDA.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/KDA.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/650d483727d9dc2a9d0fa7db3ed8e604e8d8300e",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/KDA.py"
+    }
+  },
+  {
+    "name": "NARM.py",
+    "path": "src/models/sequential/NARM.py",
+    "sha": "528441f30cd6d97c9c906996cbc906db0c4d7eec",
+    "size": 3776,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/NARM.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/NARM.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/528441f30cd6d97c9c906996cbc906db0c4d7eec",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/NARM.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/NARM.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/528441f30cd6d97c9c906996cbc906db0c4d7eec",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/NARM.py"
+    }
+  },
+  {
+    "name": "SASRec.py",
+    "path": "src/models/sequential/SASRec.py",
+    "sha": "feac2d1fa308575aa4c13c6e640e7bd54d097049",
+    "size": 3608,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/SASRec.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/SASRec.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/feac2d1fa308575aa4c13c6e640e7bd54d097049",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/SASRec.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/SASRec.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/feac2d1fa308575aa4c13c6e640e7bd54d097049",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/SASRec.py"
+    }
+  },
+  {
+    "name": "SLRCPlus.py",
+    "path": "src/models/sequential/SLRCPlus.py",
+    "sha": "08e4903cbc5dd9529ed70861ca82ec83fcb91141",
+    "size": 5414,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/SLRCPlus.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/SLRCPlus.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/08e4903cbc5dd9529ed70861ca82ec83fcb91141",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/SLRCPlus.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/SLRCPlus.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/08e4903cbc5dd9529ed70861ca82ec83fcb91141",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/SLRCPlus.py"
+    }
+  },
+  {
+    "name": "TiMiRec.py",
+    "path": "src/models/sequential/TiMiRec.py",
+    "sha": "f650e2d45a1540ba742459583d0af040fd95329a",
+    "size": 10124,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/TiMiRec.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/TiMiRec.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/f650e2d45a1540ba742459583d0af040fd95329a",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/TiMiRec.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/TiMiRec.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/f650e2d45a1540ba742459583d0af040fd95329a",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/TiMiRec.py"
+    }
+  },
+  {
+    "name": "TiSASRec.py",
+    "path": "src/models/sequential/TiSASRec.py",
+    "sha": "3e22037a072c26339b2c9dd91d25312be7b17c47",
+    "size": 8552,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/TiSASRec.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/TiSASRec.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/3e22037a072c26339b2c9dd91d25312be7b17c47",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/TiSASRec.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/TiSASRec.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/3e22037a072c26339b2c9dd91d25312be7b17c47",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/TiSASRec.py"
+    }
+  },
+  {
+    "name": "__init__.py",
+    "path": "src/models/sequential/__init__.py",
+    "sha": "1e3616f05895bfe9d7b4ec846c7093aa01875335",
+    "size": 217,
+    "url": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/__init__.py?ref=ReChorus1.0",
+    "html_url": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/__init__.py",
+    "git_url": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/1e3616f05895bfe9d7b4ec846c7093aa01875335",
+    "download_url": "https://raw.githubusercontent.com/THUwangcy/ReChorus/ReChorus1.0/src/models/sequential/__init__.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/THUwangcy/ReChorus/contents/src/models/sequential/__init__.py?ref=ReChorus1.0",
+      "git": "https://api.github.com/repos/THUwangcy/ReChorus/git/blobs/1e3616f05895bfe9d7b4ec846c7093aa01875335",
+      "html": "https://github.com/THUwangcy/ReChorus/blob/ReChorus1.0/src/models/sequential/__init__.py"
+    }
+  }
+]

@@ -1,0 +1,91 @@
+INFO:root:Namespace(model_name='TiSASRec', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-28 02:09:46 ---------------------------------------------
+INFO:root:
+================================
+ Arguments          | Values    
+================================
+ batch_size         | 256      
+ data_appendix      |          
+ dataset            | ML_1MTOPK
+ dropout            | 0        
+ early_stop         | 10       
+ emb_size           | 64       
+ epoch              | 150      
+ eval_batch_size    | 512      
+ gpu                | 0        
+ history_max        | 20       
+ l2                 | 1e-06    
+ lr                 | 0.0001   
+ main_metric        |          
+ num_heads          | 1        
+ num_layers         | 1        
+ num_neg            | 99       
+ num_workers        | 1        
+ optimizer          | Adam     
+ random_seed        | 0        
+ save_final_results | 1        
+ test_all           | 0        
+ time_max           | 512      
+ topk               | 5,10,20  
+================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/ML_1MTOPK/SeqReader.pkl
+INFO:root:#params: 289472
+INFO:root:TiSASRec(
+  (i_embeddings): Embedding(3126, 64)
+  (p_k_embeddings): Embedding(21, 64)
+  (p_v_embeddings): Embedding(21, 64)
+  (t_k_embeddings): Embedding(513, 64)
+  (t_v_embeddings): Embedding(513, 64)
+  (transformer_block): ModuleList(
+    (0): TimeIntervalTransformerLayer(
+      (masked_attn_head): TimeIntervalMultiHeadAttention(
+        (v_linear): Linear(in_features=64, out_features=64, bias=True)
+        (k_linear): Linear(in_features=64, out_features=64, bias=True)
+        (q_linear): Linear(in_features=64, out_features=64, bias=True)
+      )
+      (layer_norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout1): Dropout(p=0, inplace=False)
+      (linear1): Linear(in_features=64, out_features=64, bias=True)
+      (linear2): Linear(in_features=64, out_features=64, bias=True)
+      (layer_norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout2): Dropout(p=0, inplace=False)
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0515,NDCG@5:0.0302,HR@10:0.0995,NDCG@10:0.0455,HR@20:0.1997,NDCG@20:0.0704)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.4866 [64.6 s]	dev=(HR@5:0.4450,NDCG@5:0.3070) [0.2 s] *
+INFO:root:Epoch 2     loss=0.3719 [58.9 s]	dev=(HR@5:0.4938,NDCG@5:0.3511) [0.2 s] *
+INFO:root:Epoch 3     loss=0.3356 [55.5 s]	dev=(HR@5:0.5160,NDCG@5:0.3680) [0.1 s] *
+INFO:root:Epoch 4     loss=0.3188 [60.8 s]	dev=(HR@5:0.5211,NDCG@5:0.3759) [0.1 s] *
+INFO:root:Epoch 5     loss=0.3088 [59.5 s]	dev=(HR@5:0.5262,NDCG@5:0.3808) [0.1 s] *
+INFO:root:Epoch 6     loss=0.3023 [58.4 s]	dev=(HR@5:0.5246,NDCG@5:0.3818) [0.2 s] *
+INFO:root:Epoch 7     loss=0.2972 [58.6 s]	dev=(HR@5:0.5332,NDCG@5:0.3868) [0.1 s] *
+INFO:root:Epoch 8     loss=0.2931 [60.1 s]	dev=(HR@5:0.5301,NDCG@5:0.3863) [0.2 s]
+INFO:root:Epoch 9     loss=0.2897 [51.3 s]	dev=(HR@5:0.5340,NDCG@5:0.3888) [0.2 s] *
+INFO:root:Epoch 10    loss=0.2869 [56.6 s]	dev=(HR@5:0.5320,NDCG@5:0.3895) [0.1 s] *
+INFO:root:Epoch 11    loss=0.2846 [61.5 s]	dev=(HR@5:0.5379,NDCG@5:0.3929) [0.1 s] *
+INFO:root:Epoch 12    loss=0.2825 [58.2 s]	dev=(HR@5:0.5328,NDCG@5:0.3877) [0.2 s]
+INFO:root:Epoch 13    loss=0.2807 [51.0 s]	dev=(HR@5:0.5324,NDCG@5:0.3906) [0.2 s]
+INFO:root:Epoch 14    loss=0.2792 [59.1 s]	dev=(HR@5:0.5312,NDCG@5:0.3875) [0.1 s]
+INFO:root:Epoch 15    loss=0.2779 [59.8 s]	dev=(HR@5:0.5273,NDCG@5:0.3855) [0.1 s]
+INFO:root:Epoch 16    loss=0.2768 [57.4 s]	dev=(HR@5:0.5332,NDCG@5:0.3874) [0.1 s]
+INFO:root:Epoch 17    loss=0.2758 [56.9 s]	dev=(HR@5:0.5289,NDCG@5:0.3865) [0.1 s]
+INFO:root:Epoch 18    loss=0.2748 [58.1 s]	dev=(HR@5:0.5312,NDCG@5:0.3863) [0.2 s]
+INFO:root:Epoch 19    loss=0.2740 [56.6 s]	dev=(HR@5:0.5316,NDCG@5:0.3886) [0.1 s]
+INFO:root:Epoch 20    loss=0.2730 [56.4 s]	dev=(HR@5:0.5343,NDCG@5:0.3875) [0.2 s]
+INFO:root:Early stop at 20 based on dev result.
+INFO:root:
+Best Iter(dev)=   11	 dev=(HR@5:0.5379,NDCG@5:0.3929) [1162.4 s] 
+INFO:root:Load model from ../model/TiSASRec/TiSASRec__ML_1MTOPK__seed0.pt
+INFO:root:
+Dev  After Training: (HR@5:0.5379,NDCG@5:0.3929,HR@10:0.6686,NDCG@10:0.4352,HR@20:0.8076,NDCG@20:0.4704)
+INFO:root:
+Test After Training: (HR@5:0.5390,NDCG@5:0.4073,HR@10:0.6757,NDCG@10:0.4516,HR@20:0.8083,NDCG@20:0.4852)
+INFO:root:Saving top-100 recommendation results to: ../log/TiSASRec__ML_1MTOPK__seed0/rec-TiSASRec-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: ../log/TiSASRec__ML_1MTOPK__seed0/rec-TiSASRec-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-28 02:29:14 ---------------------------------------------

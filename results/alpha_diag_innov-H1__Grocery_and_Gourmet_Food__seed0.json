@@ -1,0 +1,72 @@
+{
+  "name": "innov-H1__Grocery_and_Gourmet_Food__seed0",
+  "dataset": "Grocery_and_Gourmet_Food",
+  "config": {
+    "alpha_mode": "global",
+    "alpha_pool": "mean",
+    "alpha_init": "1.5",
+    "gamma_mode": "fixed",
+    "gamma": "0.1",
+    "omega": "3",
+    "num_neg": "99",
+    "num_heads": "2",
+    "num_layers": "1",
+    "lr": "0.0001",
+    "dropout": "0.5"
+  },
+  "blocks": [
+    {
+      "block": 0,
+      "w_alpha_weight_norm": 0.8714016675949097,
+      "w_alpha_bias": [
+        0.3508860766887665
+      ]
+    }
+  ],
+  "n_samples": 14681,
+  "alpha": {
+    "mean": 1.7514538764953613,
+    "std": 0.16680902242660522,
+    "min": 1.0285065174102783,
+    "max": 1.9645960330963135,
+    "per_head_mean": [
+      1.7515000104904175,
+      1.7515000104904175
+    ],
+    "per_head_std": [
+      0.16680000722408295,
+      0.16680000722408295
+    ],
+    "corr_len": 0.026189680184305803
+  },
+  "alpha_by_length": [
+    {
+      "lo": 1,
+      "hi": 4,
+      "n": 4194,
+      "alpha_mean": 1.7162001132965088,
+      "alpha_std": 0.15693241357803345
+    },
+    {
+      "lo": 5,
+      "hi": 9,
+      "n": 6796,
+      "alpha_mean": 1.769106149673462,
+      "alpha_std": 0.15451745688915253
+    },
+    {
+      "lo": 10,
+      "hi": 14,
+      "n": 1717,
+      "alpha_mean": 1.7934880256652832,
+      "alpha_std": 0.14922764897346497
+    },
+    {
+      "lo": 15,
+      "hi": 20,
+      "n": 1974,
+      "alpha_mean": 1.7290204763412476,
+      "alpha_std": 0.2174757570028305
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+INFO:root:Namespace(model_name='SAFA', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-27 20:04:23 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ alpha_init         | 1.5                 
+ alpha_mode         | fixed               
+ attn_dropout       | 0.0                 
+ batch_size         | 256                 
+ beta_mode          | scalar              
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0.5                 
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 150                 
+ eval_batch_size    | 512                 
+ focal_tau          | 6.0                 
+ gamma              | 0.7                 
+ gpu                | 0                   
+ history_max        | 20                  
+ l2                 | 1e-05               
+ loss_type          | focal               
+ lr                 | 0.0001              
+ main_metric        |                     
+ n_freq_bucket      | 64                  
+ num_heads          | 2                   
+ num_layers         | 1                   
+ num_neg            | 99                  
+ num_workers        | 5                   
+ omega              | 5                   
+ optimizer          | Adam                
+ random_seed        | 0                   
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 5,10,20             
+ use_freq           | 1                   
+ use_freq_emb       | 1                   
+ use_pos_emb        | 1                   
+ use_sparse         | 1                   
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/Grocery_and_Gourmet_Food/SeqReader.pkl
+INFO:root:#params: 584449
+INFO:root:SAFA(
+  (i_embeddings): Embedding(8714, 64)
+  (p_embeddings): Embedding(21, 64)
+  (f_embeddings): Embedding(64, 64)
+  (blocks): ModuleList(
+    (0): SAFABlock(
+      (sam): SparseSelfAttention(
+        (attn_drop): Dropout(p=0.0, inplace=False)
+        (w_q): Linear(in_features=64, out_features=64, bias=True)
+        (drop): Dropout(p=0.5, inplace=False)
+      )
+      (ffn1): FFN(
+        (net): Sequential(
+          (0): Linear(in_features=64, out_features=64, bias=True)
+          (1): ReLU()
+          (2): Dropout(p=0.5, inplace=False)
+          (3): Linear(in_features=64, out_features=64, bias=True)
+        )
+      )
+      (freq): FrequencyAwareEncoder()
+      (norm_in): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (norm_out): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (norm_final): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (ffn2): FFN(
+        (net): Sequential(
+          (0): Linear(in_features=64, out_features=64, bias=True)
+          (1): GELU(approximate='none')
+          (2): Dropout(p=0.5, inplace=False)
+          (3): Linear(in_features=64, out_features=64, bias=True)
+        )
+      )
+      (drop): Dropout(p=0.5, inplace=False)
+    )
+  )
+  (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+)
+INFO:root:Test Before Training: (HR@5:0.0495,NDCG@5:0.0283,HR@10:0.0979,NDCG@10:0.0438,HR@20:0.1962,NDCG@20:0.0683)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=3.9632 [19.6 s]	dev=(HR@5:0.2451,NDCG@5:0.1594) [0.7 s] *
+INFO:root:Epoch 2     loss=3.3358 [23.4 s]	dev=(HR@5:0.2528,NDCG@5:0.1674) [0.7 s] *
+INFO:root:Epoch 3     loss=3.0349 [23.3 s]	dev=(HR@5:0.2895,NDCG@5:0.2004) [0.7 s] *
+INFO:root:Epoch 4     loss=2.8212 [23.5 s]	dev=(HR@5:0.3248,NDCG@5:0.2293) [0.7 s] *
+INFO:root:Epoch 5     loss=2.6695 [22.7 s]	dev=(HR@5:0.3522,NDCG@5:0.2533) [0.7 s] *
+INFO:root:Epoch 6     loss=2.5533 [17.4 s]	dev=(HR@5:0.3713,NDCG@5:0.2717) [0.7 s] *
+INFO:root:Epoch 7     loss=2.4545 [21.6 s]	dev=(HR@5:0.3847,NDCG@5:0.2861) [0.7 s] *
+INFO:root:Epoch 8     loss=2.3645 [22.1 s]	dev=(HR@5:0.3976,NDCG@5:0.2985) [0.8 s] *
+INFO:root:Epoch 9     loss=2.2824 [21.5 s]	dev=(HR@5:0.4075,NDCG@5:0.3082) [0.8 s] *
+INFO:root:Epoch 10    loss=2.2024 [22.2 s]	dev=(HR@5:0.4173,NDCG@5:0.3183) [0.8 s] *
+INFO:root:Epoch 11    loss=2.1277 [22.1 s]	dev=(HR@5:0.4222,NDCG@5:0.3242) [0.6 s] *
+INFO:root:Epoch 12    loss=2.0554 [17.0 s]	dev=(HR@5:0.4261,NDCG@5:0.3295) [0.7 s] *
+INFO:root:Epoch 13    loss=1.9840 [23.5 s]	dev=(HR@5:0.4308,NDCG@5:0.3345) [0.8 s] *
+INFO:root:Epoch 14    loss=1.9157 [21.0 s]	dev=(HR@5:0.4331,NDCG@5:0.3375) [0.9 s] *
+INFO:root:Epoch 15    loss=1.8469 [22.1 s]	dev=(HR@5:0.4343,NDCG@5:0.3397) [0.9 s] *
+INFO:root:Epoch 16    loss=1.7815 [22.9 s]	dev=(HR@5:0.4357,NDCG@5:0.3409) [0.8 s] *
+INFO:root:Epoch 17    loss=1.7165 [16.0 s]	dev=(HR@5:0.4374,NDCG@5:0.3427) [0.7 s] *
+INFO:root:Epoch 18    loss=1.6536 [20.5 s]	dev=(HR@5:0.4383,NDCG@5:0.3444) [1.0 s] *
+INFO:root:Epoch 19    loss=1.5915 [22.6 s]	dev=(HR@5:0.4376,NDCG@5:0.3447) [0.8 s] *
+INFO:root:Epoch 20    loss=1.5299 [21.8 s]	dev=(HR@5:0.4384,NDCG@5:0.3459) [0.8 s] *
+INFO:root:Epoch 21    loss=1.4693 [21.2 s]	dev=(HR@5:0.4378,NDCG@5:0.3458) [0.8 s]
+INFO:root:Epoch 22    loss=1.4120 [22.0 s]	dev=(HR@5:0.4385,NDCG@5:0.3454) [0.7 s]
+INFO:root:Epoch 23    loss=1.3550 [15.2 s]	dev=(HR@5:0.4391,NDCG@5:0.3462) [0.8 s] *
+INFO:root:Epoch 24    loss=1.2997 [21.2 s]	dev=(HR@5:0.4388,NDCG@5:0.3452) [0.8 s]
+INFO:root:Epoch 25    loss=1.2476 [22.8 s]	dev=(HR@5:0.4376,NDCG@5:0.3443) [0.8 s]
+INFO:root:Epoch 26    loss=1.1932 [21.0 s]	dev=(HR@5:0.4362,NDCG@5:0.3438) [0.9 s]
+INFO:root:Epoch 27    loss=1.1413 [22.2 s]	dev=(HR@5:0.4350,NDCG@5:0.3424) [0.9 s]
+INFO:root:Epoch 28    loss=1.0927 [18.7 s]	dev=(HR@5:0.4339,NDCG@5:0.3421) [0.8 s]
+INFO:root:Epoch 29    loss=1.0438 [18.3 s]	dev=(HR@5:0.4305,NDCG@5:0.3401) [0.8 s]
+INFO:root:Epoch 30    loss=0.9980 [21.4 s]	dev=(HR@5:0.4293,NDCG@5:0.3392) [0.8 s]
+INFO:root:Epoch 31    loss=0.9509 [22.6 s]	dev=(HR@5:0.4280,NDCG@5:0.3379) [0.9 s]
+INFO:root:Epoch 32    loss=0.9077 [22.1 s]	dev=(HR@5:0.4250,NDCG@5:0.3354) [0.9 s]
+INFO:root:Early stop at 32 based on dev result.
+INFO:root:
+Best Iter(dev)=   23	 dev=(HR@5:0.4391,NDCG@5:0.3462) [700.7 s] 
+INFO:root:Load model from ../model/SAFA/alpha-fixed1.5__Grocery_and_Gourmet_Food__seed0.pt
+INFO:root:
+Dev  After Training: (HR@5:0.4391,NDCG@5:0.3462,HR@10:0.5226,NDCG@10:0.3731,HR@20:0.6245,NDCG@20:0.3987)
+INFO:root:
+Test After Training: (HR@5:0.3968,NDCG@5:0.3057,HR@10:0.4827,NDCG@10:0.3335,HR@20:0.5817,NDCG@20:0.3584)
+INFO:root:Saving top-100 recommendation results to: ../log/alpha-fixed1/rec-SAFA-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: ../log/alpha-fixed1/rec-SAFA-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-27 20:16:15 ---------------------------------------------

@@ -1,0 +1,110 @@
+INFO:root:Namespace(model_name='BERT4Rec', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-27 17:44:45 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 256                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0.2                 
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 150                 
+ eval_batch_size    | 512                 
+ gpu                | 0                   
+ history_max        | 20                  
+ l2                 | 1e-06               
+ lr                 | 0.0001              
+ main_metric        |                     
+ mask_prob          | 0.2                 
+ num_heads          | 2                   
+ num_layers         | 2                   
+ num_neg            | 1                   
+ num_workers        | 5                   
+ optimizer          | Adam                
+ random_seed        | 2                   
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 5,10,20             
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/Grocery_and_Gourmet_Food/SeqReader.pkl
+INFO:root:#params: 601280
+INFO:root:BERT4Rec(
+  (i_embeddings): Embedding(8715, 64)
+  (encoder): BiTransformerEncoder(
+    (p_embeddings): Embedding(22, 64)
+    (transformer_block): ModuleList(
+      (0-1): 2 x TransformerLayer(
+        (masked_attn_head): MultiHeadAttention(
+          (q_linear): Linear(in_features=64, out_features=64, bias=True)
+          (k_linear): Linear(in_features=64, out_features=64, bias=True)
+          (v_linear): Linear(in_features=64, out_features=64, bias=True)
+        )
+        (layer_norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (linear1): Linear(in_features=64, out_features=64, bias=True)
+        (linear2): Linear(in_features=64, out_features=64, bias=True)
+        (layer_norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        (dropout2): Dropout(p=0.2, inplace=False)
+      )
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0552,NDCG@5:0.0336,HR@10:0.1084,NDCG@10:0.0505,HR@20:0.2140,NDCG@20:0.0769)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=8.4518 [8.8 s]	dev=(HR@5:0.1965,NDCG@5:0.1219) [0.5 s] *
+INFO:root:Epoch 2     loss=7.8086 [10.0 s]	dev=(HR@5:0.2185,NDCG@5:0.1419) [0.5 s] *
+INFO:root:Epoch 3     loss=7.5603 [10.5 s]	dev=(HR@5:0.2492,NDCG@5:0.1720) [0.5 s] *
+INFO:root:Epoch 4     loss=7.4359 [8.6 s]	dev=(HR@5:0.2601,NDCG@5:0.1773) [0.5 s] *
+INFO:root:Epoch 5     loss=7.2717 [10.0 s]	dev=(HR@5:0.2578,NDCG@5:0.1738) [0.5 s]
+INFO:root:Epoch 6     loss=7.1432 [9.9 s]	dev=(HR@5:0.2743,NDCG@5:0.1863) [0.5 s] *
+INFO:root:Epoch 7     loss=7.0147 [9.1 s]	dev=(HR@5:0.2889,NDCG@5:0.1979) [0.5 s] *
+INFO:root:Epoch 8     loss=6.8990 [9.9 s]	dev=(HR@5:0.2970,NDCG@5:0.2039) [0.5 s] *
+INFO:root:Epoch 9     loss=6.8076 [10.2 s]	dev=(HR@5:0.2996,NDCG@5:0.2074) [0.5 s] *
+INFO:root:Epoch 10    loss=6.7279 [9.2 s]	dev=(HR@5:0.3051,NDCG@5:0.2121) [0.5 s] *
+INFO:root:Epoch 11    loss=6.6494 [10.2 s]	dev=(HR@5:0.3041,NDCG@5:0.2130) [0.5 s] *
+INFO:root:Epoch 12    loss=6.5857 [10.3 s]	dev=(HR@5:0.3062,NDCG@5:0.2165) [0.5 s] *
+INFO:root:Epoch 13    loss=6.5090 [8.8 s]	dev=(HR@5:0.3040,NDCG@5:0.2147) [0.5 s]
+INFO:root:Epoch 14    loss=6.4579 [10.0 s]	dev=(HR@5:0.3105,NDCG@5:0.2196) [0.6 s] *
+INFO:root:Epoch 15    loss=6.4009 [10.1 s]	dev=(HR@5:0.3103,NDCG@5:0.2211) [0.6 s] *
+INFO:root:Epoch 16    loss=6.3414 [9.2 s]	dev=(HR@5:0.3109,NDCG@5:0.2230) [0.5 s] *
+INFO:root:Epoch 17    loss=6.3017 [9.9 s]	dev=(HR@5:0.3155,NDCG@5:0.2273) [0.5 s] *
+INFO:root:Epoch 18    loss=6.2512 [9.8 s]	dev=(HR@5:0.3170,NDCG@5:0.2297) [0.5 s] *
+INFO:root:Epoch 19    loss=6.2068 [8.8 s]	dev=(HR@5:0.3155,NDCG@5:0.2293) [0.5 s]
+INFO:root:Epoch 20    loss=6.1730 [9.7 s]	dev=(HR@5:0.3184,NDCG@5:0.2317) [0.6 s] *
+INFO:root:Epoch 21    loss=6.1279 [10.1 s]	dev=(HR@5:0.3196,NDCG@5:0.2334) [0.5 s] *
+INFO:root:Epoch 22    loss=6.0785 [8.4 s]	dev=(HR@5:0.3189,NDCG@5:0.2338) [0.4 s] *
+INFO:root:Epoch 23    loss=6.0430 [10.1 s]	dev=(HR@5:0.3186,NDCG@5:0.2348) [0.5 s] *
+INFO:root:Epoch 24    loss=6.0115 [9.8 s]	dev=(HR@5:0.3231,NDCG@5:0.2384) [0.5 s] *
+INFO:root:Epoch 25    loss=5.9621 [9.6 s]	dev=(HR@5:0.3227,NDCG@5:0.2392) [0.5 s] *
+INFO:root:Epoch 26    loss=5.9243 [9.3 s]	dev=(HR@5:0.3196,NDCG@5:0.2369) [0.5 s]
+INFO:root:Epoch 27    loss=5.8931 [8.3 s]	dev=(HR@5:0.3227,NDCG@5:0.2384) [0.5 s]
+INFO:root:Epoch 28    loss=5.8557 [9.8 s]	dev=(HR@5:0.3222,NDCG@5:0.2387) [0.5 s]
+INFO:root:Epoch 29    loss=5.8187 [9.8 s]	dev=(HR@5:0.3210,NDCG@5:0.2381) [0.5 s]
+INFO:root:Epoch 30    loss=5.7798 [8.4 s]	dev=(HR@5:0.3200,NDCG@5:0.2374) [0.5 s]
+INFO:root:Epoch 31    loss=5.7436 [9.8 s]	dev=(HR@5:0.3246,NDCG@5:0.2402) [0.5 s] *
+INFO:root:Epoch 32    loss=5.7113 [9.7 s]	dev=(HR@5:0.3162,NDCG@5:0.2339) [0.5 s]
+INFO:root:Epoch 33    loss=5.6745 [8.7 s]	dev=(HR@5:0.3220,NDCG@5:0.2396) [0.5 s]
+INFO:root:Epoch 34    loss=5.6424 [10.2 s]	dev=(HR@5:0.3180,NDCG@5:0.2369) [0.4 s]
+INFO:root:Epoch 35    loss=5.5986 [10.0 s]	dev=(HR@5:0.3159,NDCG@5:0.2350) [0.5 s]
+INFO:root:Epoch 36    loss=5.5715 [8.5 s]	dev=(HR@5:0.3167,NDCG@5:0.2348) [0.5 s]
+INFO:root:Epoch 37    loss=5.5456 [9.8 s]	dev=(HR@5:0.3093,NDCG@5:0.2312) [0.5 s]
+INFO:root:Epoch 38    loss=5.5027 [9.9 s]	dev=(HR@5:0.3144,NDCG@5:0.2344) [0.5 s]
+INFO:root:Epoch 39    loss=5.4709 [8.7 s]	dev=(HR@5:0.3149,NDCG@5:0.2342) [0.5 s]
+INFO:root:Epoch 40    loss=5.4331 [10.2 s]	dev=(HR@5:0.3150,NDCG@5:0.2335) [0.6 s]
+INFO:root:Early stop at 40 based on dev result.
+INFO:root:
+Best Iter(dev)=   31	 dev=(HR@5:0.3246,NDCG@5:0.2402) [402.1 s] 
+INFO:root:Load model from ../model/BERT4Rec/BERT4Rec__Grocery_and_Gourmet_Food__seed2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.3246,NDCG@5:0.2402,HR@10:0.4150,NDCG@10:0.2693,HR@20:0.5352,NDCG@20:0.2996)
+INFO:root:
+Test After Training: (HR@5:0.2747,NDCG@5:0.1986,HR@10:0.3641,NDCG@10:0.2273,HR@20:0.4877,NDCG@20:0.2583)
+INFO:root:Saving top-100 recommendation results to: ../log/BERT4Rec__Grocery_and_Gourmet_Food__seed2/rec-BERT4Rec-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: ../log/BERT4Rec__Grocery_and_Gourmet_Food__seed2/rec-BERT4Rec-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-27 17:51:35 ---------------------------------------------

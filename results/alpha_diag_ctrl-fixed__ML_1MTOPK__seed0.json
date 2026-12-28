@@ -1,0 +1,68 @@
+{
+  "name": "ctrl-fixed__ML_1MTOPK__seed0",
+  "dataset": "ML_1MTOPK",
+  "config": {
+    "alpha_mode": "fixed",
+    "alpha_pool": "sum",
+    "alpha_init": "1.5",
+    "gamma_mode": "fixed",
+    "gamma": "0.7",
+    "omega": "5",
+    "num_neg": "99",
+    "num_heads": "2",
+    "num_layers": "1",
+    "lr": "0.0001",
+    "dropout": "0.5"
+  },
+  "blocks": [
+    {
+      "block": 0
+    }
+  ],
+  "n_samples": 2874,
+  "alpha": {
+    "mean": 1.5,
+    "std": 0.0,
+    "min": 1.5,
+    "max": 1.5,
+    "per_head_mean": [
+      1.5,
+      1.5
+    ],
+    "per_head_std": [
+      0.0,
+      0.0
+    ],
+    "corr_len": NaN
+  },
+  "alpha_by_length": [
+    {
+      "lo": 1,
+      "hi": 4,
+      "n": 7,
+      "alpha_mean": 1.5,
+      "alpha_std": 0.0
+    },
+    {
+      "lo": 5,
+      "hi": 9,
+      "n": 10,
+      "alpha_mean": 1.5,
+      "alpha_std": 0.0
+    },
+    {
+      "lo": 10,
+      "hi": 14,
+      "n": 12,
+      "alpha_mean": 1.5,
+      "alpha_std": 0.0
+    },
+    {
+      "lo": 15,
+      "hi": 20,
+      "n": 2845,
+      "alpha_mean": 1.5,
+      "alpha_std": 0.0
+    }
+  ]
+}

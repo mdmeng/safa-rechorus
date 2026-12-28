@@ -1,0 +1,71 @@
+INFO:root:Namespace(model_name='BERT4Rec', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-27 15:05:02 ---------------------------------------------
+INFO:root:
+=================================
+ Arguments          | Values     
+=================================
+ batch_size         | 256       
+ data_appendix      |           
+ dataset            | ML_1MTOPK 
+ dropout            | 0.5       
+ early_stop         | 10        
+ emb_size           | 64        
+ epoch              | 2         
+ eval_batch_size    | 512       
+ gpu                | 0         
+ history_max        | 20        
+ l2                 | 0         
+ lr                 | 0.001     
+ main_metric        |           
+ mask_prob          | 0.2       
+ num_heads          | 2         
+ num_layers         | 2         
+ num_neg            | 1         
+ num_workers        | 5         
+ optimizer          | Adam      
+ random_seed        | 0         
+ save_final_results | 1         
+ test_all           | 0         
+ topk               | 5,10,20,50
+=================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/ML_1MTOPK/SeqReader.pkl
+INFO:root:#params: 243648
+INFO:root:BERT4Rec(
+  (i_embeddings): Embedding(3127, 64)
+  (encoder): BiTransformerEncoder(
+    (p_embeddings): Embedding(22, 64)
+    (transformer_block): ModuleList(
+      (0-1): 2 x TransformerLayer(
+        (masked_attn_head): MultiHeadAttention(
+          (q_linear): Linear(in_features=64, out_features=64, bias=True)
+          (k_linear): Linear(in_features=64, out_features=64, bias=True)
+          (v_linear): Linear(in_features=64, out_features=64, bias=True)
+        )
+        (layer_norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        (dropout1): Dropout(p=0.5, inplace=False)
+        (linear1): Linear(in_features=64, out_features=64, bias=True)
+        (linear2): Linear(in_features=64, out_features=64, bias=True)
+        (layer_norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+        (dropout2): Dropout(p=0.5, inplace=False)
+      )
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0581,NDCG@5:0.0323,HR@10:0.1152,NDCG@10:0.0503,HR@20:0.2168,NDCG@20:0.0758,HR@50:0.5073,NDCG@50:0.1324)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=6.3508 [19.1 s]	dev=(HR@5:0.3774,NDCG@5:0.2542) [0.2 s] *
+INFO:root:Epoch 2     loss=5.7769 [18.4 s]	dev=(HR@5:0.3946,NDCG@5:0.2657) [0.2 s] *
+INFO:root:
+Best Iter(dev)=    2	 dev=(HR@5:0.3946,NDCG@5:0.2657) [37.7 s] 
+INFO:root:Load model from ../model/BERT4Rec/BERT4Rec__ML_1MTOPK__0__lr=0.001__l2=0__emb_size=64__num_layers=2__num_heads=2__mask_prob=0.2.pt
+INFO:root:
+Dev  After Training: (HR@5:0.3946,NDCG@5:0.2657,HR@10:0.5570,NDCG@10:0.3177,HR@20:0.7162,NDCG@20:0.3577,HR@50:0.9223,NDCG@50:0.3992)
+INFO:root:
+Test After Training: (HR@5:0.3820,NDCG@5:0.2560,HR@10:0.5424,NDCG@10:0.3077,HR@20:0.7321,NDCG@20:0.3556,HR@50:0.9315,NDCG@50:0.3957)
+INFO:root:Saving top-100 recommendation results to: ../log/smoke2_BERT4Rec_ML_1MTOPK/rec-BERT4Rec-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: ../log/smoke2_BERT4Rec_ML_1MTOPK/rec-BERT4Rec-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-27 15:05:42 ---------------------------------------------

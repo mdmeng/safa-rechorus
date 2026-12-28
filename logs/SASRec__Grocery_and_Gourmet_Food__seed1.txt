@@ -1,0 +1,89 @@
+INFO:root:Namespace(model_name='SASRec', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-28 01:35:58 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 256                 
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0.0                 
+ early_stop         | 10                  
+ emb_size           | 64                  
+ epoch              | 150                 
+ eval_batch_size    | 512                 
+ gpu                | 0                   
+ history_max        | 20                  
+ l2                 | 1e-06               
+ lr                 | 0.0001              
+ main_metric        |                     
+ num_heads          | 1                   
+ num_layers         | 1                   
+ num_neg            | 99                  
+ num_workers        | 5                   
+ optimizer          | Adam                
+ random_seed        | 1                   
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 5,10,20             
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/Grocery_and_Gourmet_Food/SeqReader.pkl
+INFO:root:#params: 580096
+INFO:root:SASRec(
+  (i_embeddings): Embedding(8714, 64)
+  (p_embeddings): Embedding(21, 64)
+  (transformer_block): ModuleList(
+    (0): TransformerLayer(
+      (masked_attn_head): MultiHeadAttention(
+        (q_linear): Linear(in_features=64, out_features=64, bias=True)
+        (k_linear): Linear(in_features=64, out_features=64, bias=True)
+        (v_linear): Linear(in_features=64, out_features=64, bias=True)
+      )
+      (layer_norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout1): Dropout(p=0.0, inplace=False)
+      (linear1): Linear(in_features=64, out_features=64, bias=True)
+      (linear2): Linear(in_features=64, out_features=64, bias=True)
+      (layer_norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+      (dropout2): Dropout(p=0.0, inplace=False)
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@5:0.0510,NDCG@5:0.0294,HR@10:0.1031,NDCG@10:0.0460,HR@20:0.2046,NDCG@20:0.0713)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.6017 [16.6 s]	dev=(HR@5:0.2450,NDCG@5:0.1602) [0.6 s] *
+INFO:root:Epoch 2     loss=0.5282 [13.5 s]	dev=(HR@5:0.2930,NDCG@5:0.1965) [0.5 s] *
+INFO:root:Epoch 3     loss=0.4832 [13.5 s]	dev=(HR@5:0.3528,NDCG@5:0.2445) [0.5 s] *
+INFO:root:Epoch 4     loss=0.4488 [13.1 s]	dev=(HR@5:0.3761,NDCG@5:0.2687) [0.5 s] *
+INFO:root:Epoch 5     loss=0.4211 [12.8 s]	dev=(HR@5:0.3943,NDCG@5:0.2881) [0.5 s] *
+INFO:root:Epoch 6     loss=0.3961 [12.1 s]	dev=(HR@5:0.4113,NDCG@5:0.3067) [0.5 s] *
+INFO:root:Epoch 7     loss=0.3738 [12.3 s]	dev=(HR@5:0.4227,NDCG@5:0.3210) [0.5 s] *
+INFO:root:Epoch 8     loss=0.3545 [13.0 s]	dev=(HR@5:0.4313,NDCG@5:0.3313) [0.5 s] *
+INFO:root:Epoch 9     loss=0.3373 [13.3 s]	dev=(HR@5:0.4381,NDCG@5:0.3393) [0.4 s] *
+INFO:root:Epoch 10    loss=0.3218 [12.4 s]	dev=(HR@5:0.4401,NDCG@5:0.3432) [0.5 s] *
+INFO:root:Epoch 11    loss=0.3082 [12.1 s]	dev=(HR@5:0.4429,NDCG@5:0.3477) [0.5 s] *
+INFO:root:Epoch 12    loss=0.2954 [13.0 s]	dev=(HR@5:0.4429,NDCG@5:0.3491) [0.4 s] *
+INFO:root:Epoch 13    loss=0.2835 [13.1 s]	dev=(HR@5:0.4449,NDCG@5:0.3512) [0.5 s] *
+INFO:root:Epoch 14    loss=0.2724 [12.3 s]	dev=(HR@5:0.4421,NDCG@5:0.3505) [0.5 s]
+INFO:root:Epoch 15    loss=0.2623 [11.9 s]	dev=(HR@5:0.4398,NDCG@5:0.3505) [0.5 s]
+INFO:root:Epoch 16    loss=0.2530 [12.6 s]	dev=(HR@5:0.4378,NDCG@5:0.3483) [0.4 s]
+INFO:root:Epoch 17    loss=0.2443 [12.9 s]	dev=(HR@5:0.4357,NDCG@5:0.3478) [0.4 s]
+INFO:root:Epoch 18    loss=0.2358 [13.2 s]	dev=(HR@5:0.4342,NDCG@5:0.3469) [0.4 s]
+INFO:root:Epoch 19    loss=0.2284 [12.0 s]	dev=(HR@5:0.4309,NDCG@5:0.3452) [0.4 s]
+INFO:root:Epoch 20    loss=0.2209 [12.2 s]	dev=(HR@5:0.4301,NDCG@5:0.3443) [0.4 s]
+INFO:root:Epoch 21    loss=0.2145 [13.5 s]	dev=(HR@5:0.4250,NDCG@5:0.3409) [0.4 s]
+INFO:root:Epoch 22    loss=0.2082 [13.1 s]	dev=(HR@5:0.4244,NDCG@5:0.3408) [0.5 s]
+INFO:root:Early stop at 22 based on dev result.
+INFO:root:
+Best Iter(dev)=   13	 dev=(HR@5:0.4449,NDCG@5:0.3512) [295.2 s] 
+INFO:root:Load model from ../model/SASRec/SASRec__Grocery_and_Gourmet_Food__seed1.pt
+INFO:root:
+Dev  After Training: (HR@5:0.4449,NDCG@5:0.3512,HR@10:0.5259,NDCG@10:0.3773,HR@20:0.6299,NDCG@20:0.4035)
+INFO:root:
+Test After Training: (HR@5:0.3968,NDCG@5:0.3056,HR@10:0.4833,NDCG@10:0.3335,HR@20:0.5813,NDCG@20:0.3582)
+INFO:root:Saving top-100 recommendation results to: ../log/SASRec__Grocery_and_Gourmet_Food__seed1/rec-SASRec-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: ../log/SASRec__Grocery_and_Gourmet_Food__seed1/rec-SASRec-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-28 01:41:02 ---------------------------------------------

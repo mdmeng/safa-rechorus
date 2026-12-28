@@ -1,0 +1,11 @@
+# 本项目实际运行环境：WSL2 Ubuntu 22.04 + Python 3.10 + CUDA 12.1
+# torch 建议按官方源安装：pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+# （无 GPU 时把 main.py 的 --gpu 去掉即可走 CPU，速度较慢）
+numpy
+pandas
+scipy
+scikit-learn
+tqdm
+pyyaml
+requests
+matplotlib
